@@ -7,6 +7,59 @@
   box-sizing: border-box;
 }
 
+.top-bar {
+  height: 90px;
+  width: 100%;
+  background-color: #000;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  border-bottom: 2px solid #0f9d58;
+
+  display: flex;
+  align-items: center;
+}
+
+.top-bar .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.brand-name {
+  color: #ffffff;
+  font-size: 2rem; /* amentar o tamanho do ontake na barra */
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.power {
+  color: #0f9d58;
+  font-size: 2.5rem; /* amentar o tamanho do botao power */
+  animation: blink 1.4s infinite;
+}
+
+
+/* ANIMAÇÃO PISCAR */
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.2; }
+  100% { opacity: 1; }
+}
+
+
 /* ===============================
    ESTILO GLOBAL
    =============================== */
@@ -19,19 +72,16 @@ body {
 /* ===============================
    HERO SECTION
    =============================== */
-
-/* Container principal da hero */
 .hero {
   position: relative;
   min-height: 100vh;
-  background: url("./assets/images/hero.jpg.jpeg") center/cover no-repeat;
+  background: url("./assets/images/hero.jpeg") center/cover no-repeat;
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 20px;
+  justify-content: flex-start;
+  padding-top: 120px;
 }
 
-/* Camada escura sobre a imagem/vídeo */
 .hero-overlay {
   position: absolute;
   inset: 0;
@@ -39,103 +89,56 @@ body {
   z-index: 1;
 }
 
-/* Conteúdo da hero (logo, título, texto, botão) */
 .hero-content {
   position: relative;
   z-index: 2;
-
   display: flex;
   flex-direction: column;
   align-items: center;
-
   text-align: center;
-  padding: 20px;
+  padding: 10px;
   max-width: 720px;
   width: 100%;
 }
+  
 
-/* Título principal da hero */
-.hero h1 {
-  transform: translateY(-140px); /* sobe apenas o título */
+/* sobe ou desce SÓ esse texto capturando.. */
+.hero-title {
+  transform: translateY(80px); /* sobe só ele */
+  font-size: 20px;
+  font-size: 1.8rem;
 }
 
-/* Subtítulo da hero */
-.hero .hero-subtitle {
-  font-size: 15px; /* controla tamanho do texto "Produção de vídeo..." */
+ .hero-cta {
+  transform: translateY(130px); /* desce só o botão */
 }
 
-/* ===============================
-   LOGO ONTAKE
-   =============================== */
 
-/* Container da logo */
-.logo {
+.hero-bottom {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 200px;
-}
-
-/* Ícone de power animado */
-.logo-power {
-  font-size: 74px;
-  color: #00c97b;
-  animation: powerPulse 2s infinite;
-  line-height: 1;
-}
-
-/* Texto ONTAKE */
-.logo-text {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-
-  font-size: 88px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  color: #ffffff;
-}
-
-/* Animação do power */
-@keyframes powerPulse {
-  0% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.5;
-    transform: scale(1.15);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
+  gap: px; /* espaço entre texto e botão */
 }
 
 /* ===============================
    BOTÃO PRINCIPAL (CTA)
    =============================== */
-
 .btn-primary {
-  margin-top: 28px;
-
   background: #00c97b;
   color: #000;
-
   padding: 16px 36px;
   border-radius: 40px;
-
   font-size: 16px;
   font-weight: 600;
   text-decoration: none;
-
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-
   transition: all 0.3s ease;
 }
+
 
 .btn-primary:hover {
   transform: translateY(-2px);
@@ -145,13 +148,11 @@ body {
 /* ===============================
    SERVIÇOS
    =============================== */
-
 .services {
   padding: 80px 20px;
   background-color: #0b0b0b;
 }
 
-/* Cabeçalho da seção */
 .services-header {
   text-align: center;
   margin-bottom: 50px;
@@ -174,7 +175,6 @@ body {
   border-radius: 2px;
 }
 
-/* Lista de serviços */
 .services-list {
   max-width: 900px;
   margin: 0 auto;
@@ -183,7 +183,6 @@ body {
   gap: 20px;
 }
 
-/* Card individual */
 .service-card {
   background: linear-gradient(145deg, #111, #0d0d0d);
   padding: 25px;
@@ -197,7 +196,6 @@ body {
   border-color: #0f9d58;
 }
 
-/* Ícone do serviço */
 .service-card .icon {
   width: 42px;
   height: 42px;
@@ -211,7 +209,6 @@ body {
   margin-bottom: 15px;
 }
 
-/* Texto do serviço */
 .service-card h3 {
   font-size: 1.1rem;
   margin-bottom: 10px;
@@ -226,7 +223,6 @@ body {
 /* ===============================
    POR QUE ESCOLHER A ONTAKE
    =============================== */
-
 .why {
   padding: 80px 20px;
   background: radial-gradient(circle at top, #111, #0b0b0b);
@@ -253,7 +249,6 @@ body {
   color: #bdbdbd;
 }
 
-/* Lista */
 .why-list {
   display: flex;
   flex-direction: column;
@@ -262,7 +257,6 @@ body {
   margin: 0 auto;
 }
 
-/* Item */
 .why-item {
   text-align: center;
 }
@@ -284,7 +278,6 @@ body {
 /* ===============================
    TIME
    =============================== */
-
 .team {
   padding: 80px 20px;
   background-color: #0b0b0b;
@@ -313,108 +306,190 @@ body {
 
 .team-list {
   display: flex;
-  justify-content: center;
-  gap: 40px;
-  flex-wrap: wrap;
+  justify-content: center; /* centraliza os membros */
+  gap: 20px; /* espaço entre os membros */
+  flex-wrap: wrap; /* permite quebrar linha se necessário */
 }
 
 .team-member {
   text-align: center;
+  background-color: #111;
+  padding: 15px;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 30%; /* cada membro ocupa 30% da largura da tela */
+  min-width: 150px; /* evita ficar muito pequeno em celulares */
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(15, 157, 88, 0.5);
 }
 
 .team-member img {
-  width: 150px;
-  height: 150px;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 8px;
   border: 2px solid #0f9d58;
   margin-bottom: 15px;
 }
 
-/* ===============================
-   CONTATO
-   =============================== */
-
-.contact {
-  padding: 100px 20px;
-  background: radial-gradient(circle at top, #111, #0b0b0b);
+.team-member h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #fff;
 }
 
-/* CTA final */
-.contact-cta {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 80px;
-}
-
-.contact-cta h2 {
-  font-size: 2.6rem;
-  font-weight: 600;
-  margin-bottom: 15px;
-}
-
-.contact-cta p {
-  font-size: 1rem;
+.team-member p {
+  margin: 5px 0 0;
+  font-size: 0.9rem;
   color: #bdbdbd;
 }
 
-/* Conteúdo */
-.contact-content {
+/* RESPONSIVO: telas menores que 768px */
+@media (max-width: 768px) {
+  .team-member {
+    width: 45%; /* dois membros por linha no celular */
+  }
+}
+
+/* RESPONSIVO: telas menores que 480px */
+@media (max-width: 480px) {
+  .team-member {
+    width: 90%; /* um membro por linha em celular pequeno */
+  }
+}
+
+
+/* ===============================
+   CONTATO / FOOTER (Ícone à esquerda)
+   =============================== */
+.contact {
+  padding: 80px 20px;
+  background-color: #0b0b0b;
+  color: #fff;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-header h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.contact-header span {
+  color: #0f9d58;
+}
+
+.contact-header .line {
+  width: 60px;
+  height: 3px;
+  background-color: #0f9d58;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.contact-header p {
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+/* Lista de contatos */
+.contact-list {
   max-width: 900px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-/* Texto */
-.contact-text h3 {
-  font-size: 1.6rem;
-  margin-bottom: 15px;
-}
-
-.contact-text p {
-  font-size: 0.95rem;
-  color: #bdbdbd;
-  line-height: 1.6;
-}
-
-/* Itens de contato */
-.contact-item {
+/* Card individual */
+.contact-card {
+  background: linear-gradient(145deg, #111, #0d0d0d);
+  padding: 20px 25px;
+  border-radius: 12px;
+  border: 1px solid #1f1f1f;
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 20px;
+  gap: 20px;
+  transition: all 0.3s ease;
 }
 
-.contact-icon {
-  width: 44px;
-  height: 44px;
-  background: #16a34a;
-  border-radius: 12px;
+.contact-card:hover {
+  transform: translateY(-4px);
+  border-color: #0f9d58;
+}
 
+/* Ícone */
+.contact-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.contact-icon i {
+  font-size: 28px;
   color: #fff;
-  font-size: 20px;
 }
 
-/* ===============================
-   RESPONSIVO
-   =============================== */
+/* Cores específicas para cada serviço */
+.contact-icon.whatsapp { background-color: #25d366; } /* verde */
+.contact-icon.email { background-color: #1e90ff; } /* azul */
+.contact-icon.instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); } /* gradiente Instagram */
 
+/* Texto ao lado do ícone */
+.contact-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.contact-info p {
+  margin: 2px 0 0 0;
+  font-size: 1rem;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  color: #1da1f2;
+}
+
+/* RESPONSIVO */
 @media (max-width: 768px) {
-
-  .hero h1 {
-    font-size: 2rem;
+  .contact-card {
+    flex-direction: column;
+    align-items: flex-start;
   }
-
-  .logo-text {
-    font-size: 75px;
+  .contact-icon {
+    margin-bottom: 10px;
   }
-
 }
+/* LOGO NA HERO */
+.hero-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.hero-power {
+  font-size: 72px;
+  color: #0f9d58;
+  animation: blink 1.4s infinite;
+}
+
+.hero-name {
+  font-size: 82px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+

@@ -6,10 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- CSS -->
+
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
+
+<!-- BARRA TOPO -->
+<header class="top-bar">
+  <div class="container">
+    <div class="brand">
+      <i class="fa-solid fa-power-off power"></i>
+      <span class="brand-name">NTAKE</span>
+    </div>
+  </div>
+</header>
 
 <body>
 
@@ -18,35 +29,27 @@
 
   <div class="hero-content">
 
-    <!-- LOGO -->
-<div class="logo">
-  <span class="logo-text">
-    <i class="fa-solid fa-power-off logo-power"></i>NTAKE
-  </span>
-</div>
-
-
-    <h1>
+  <!-- TEXTO DE CIMA -->
+  <div class="hero-top">
+    <h1 class="hero-title">
       Capturando Momentos Que<br>
       Contam Sua História
     </h1>
-
-    <p class="hero-subtitle">
-  Produção de vídeo profissional para eventos, casamentos e momentos
-  corporativos que merecem ser lembrados para sempre
-</p>
-
-
-    <a 
-  href="https://wa.me/5531994068549" 
-  class="btn-primary" 
-  target="_blank"
->
-  Solicitar orçamento
-</a>
-
-
   </div>
+
+  <!-- TEXTO + BOTÃO DE BAIXO -->
+  <div class="hero-bottom">
+
+
+    <div class="hero-cta">
+      <a href="#" class="btn-primary">Solicitar orçamento</a>
+    </div>
+  </div>
+
+</div>
+
+
+
 </section>
 
 
@@ -157,18 +160,33 @@
   <div class="team-list">
 
     <div class="team-member">
-      <img src="assets/images/juliany.jpeg" alt="Juliany - ONTAKE">
-      <h3>Juliany</h3>
+      <img src="assets/images/juliany.jpeg" alt="Colaborador - ONTAKE">
+      <h3>Juliany Martins</h3>
+      <p>VideoMaker</p>
     </div>
 
     <div class="team-member">
-      <img src="assets/images/josiane.jpeg" alt="Josiane - ONTAKE">
-      <h3>Josiane</h3>
+      <img src="assets/images/josiane.jpeg" alt="Colaborador - ONTAKE">
+      <h3>Josiane Martins</h3>
+      <p>VideoMaker</p>
+    </div>
+
+    <div class="team-member">
+      <img src="assets/images/iago.jpeg" alt="Colaborador - ONTAKE">
+      <h3>Iago Costa</h3>
+      <p>VideoMaker</p>
+    </div>
+
+    <div class="team-member">
+      <img src="assets/images/rafael (1).jpeg" alt="Colaborador - ONTAKE">
+      <h3>Rafael Lara</h3>
+      <p>VideoMaker</p>
     </div>
 
   </div>
 
 </section>
+
 <!-- CTA FINAL -->
 <section class="cta">
 
@@ -183,47 +201,50 @@
 
 
 <!-- CONTATO -->
+<!-- CONTATO / FOOTER -->
 <section class="contact">
 
-  <div class="contact-content">
+  <div class="contact-header">
+    <h2>Entre em <span>Contato</span></h2>
+    <div class="line"></div>
+    <p>Seja para eventos, casamentos ou edição profissional, fale conosco!</p>
+  </div>
 
-    <div class="contact-text">
-      <h3>Entre em contato</h3>
-      <p>
-        Seja para planejar um casamento, evento corporativo ou precisar de edição de vídeo profissional,
-        estamos aqui para dar vida à sua visão. Entre em contato por qualquer um dos canais abaixo.
-      </p>
+  <div class="contact-list">
+
+    <!-- WhatsApp -->
+    <div class="contact-card">
+      <div class="contact-icon whatsapp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </div>
+      <div class="contact-info">
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/553199999999" target="_blank">+55 31 99999-9999</a></p>
+      </div>
     </div>
 
-    <div class="contact-grid">
-
-      <div class="contact-item">
-        <div class="contact-icon">
-          <i class="fa-brands fa-whatsapp"></i>
-        </div>
-        <small>WhatsApp</small>
-        <strong>(31) 999999999</strong>
+    <!-- Email -->
+    <div class="contact-card">
+      <div class="contact-icon email">
+        <i class="fa-solid fa-envelope"></i>
       </div>
-
-      <div class="contact-item">
-        <div class="contact-icon">
-          <i class="fa-solid fa-envelope"></i>
-        </div>
-        <small>Email</small>
-        <strong>ontake@gmail.com</strong>
+      <div class="contact-info">
+        <h3>Email</h3>
+        <p><a href="mailto:ontake@gmail.com">ontake@gmail.com</a></p>
       </div>
+    </div>
 
-      <div class="contact-item">
-        <div class="contact-icon">
-          <i class="fa-brands fa-instagram"></i>
-        </div>
-        <small>Instagram</small>
-        <strong>@ontake</strong>
+    <!-- Instagram -->
+    <div class="contact-card">
+      <div class="contact-icon instagram">
+        <i class="fa-brands fa-instagram"></i>
       </div>
-
+      <div class="contact-info">
+        <h3>Instagram</h3>
+        <p><a href="https://instagram.com/ontake" target="_blank">@ontake</a></p>
+      </div>
     </div>
 
   </div>
 
 </section>
-
